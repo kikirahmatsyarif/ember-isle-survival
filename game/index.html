@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ember Isle — Survival</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+  <div id="hud">
+    <span id="hud-health">❤ 100</span>
+    <span id="hud-hunger">🍗 100</span>
+    <span id="hud-time">☀ Day 1 — Morning</span>
+    <span id="hud-inv">🪵 0 &nbsp;🪨 0 &nbsp;🍓 0 &nbsp;🔥 0</span>
+  </div>
+  <div id="help">WASD / arrows: move &nbsp;•&nbsp; E: gather &nbsp;•&nbsp; F: eat berry &nbsp;•&nbsp; B: build campfire (5 wood + 3 stone) &nbsp;•&nbsp; N: build shelter (8 wood) &nbsp;•&nbsp; Survive 3 days. Wolves come at night — stay near fire.</div>
+  <div id="overlay"></div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
