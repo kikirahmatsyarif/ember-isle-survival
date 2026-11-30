@@ -1,3 +1,4 @@
+/* Ember Isle page chrome: dark backdrop, centred 960px column, plain HUD. */
 body { margin: 0; background: #101820; color: #eee; font-family: system-ui, sans-serif; }
 #wrap { width: 960px; margin: 12px auto; }
 canvas { display: block; border: 3px solid #333; border-radius: 8px; background: #7ec850; }
