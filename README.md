@@ -17,6 +17,13 @@ node main.ts --serve
 
 Controls: WASD / arrows to move, E to gather, F to eat a berry, B to build a campfire (5 wood + 3 stone), N to build a shelter (8 wood).
 
+## How to play
+
+Gather by day — trees give wood, grey rocks give stone, red bushes give berries.
+Spend 5 wood + 3 stone on a campfire before dark: wolves come out at night and
+only fire keeps them away. Spend 8 wood on a shelter to heal while you rest.
+Eat berries (F) when hunger runs low. Survive all 3 days to win.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=clever-tapir-38-1307&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
