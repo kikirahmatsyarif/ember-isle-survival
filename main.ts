@@ -3,6 +3,7 @@
 // loads offline (game/index.html, no library, no network request). main.ts copies
 // game/ and screenshots/ from beside this file to /output and writes
 // /output/dossier.json, the summary the judge reads, with the vendored make.fun library.
+// Survive three days: gather by day, keep a fire burning at night, eat to stay fed.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
