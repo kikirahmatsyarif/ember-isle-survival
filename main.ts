@@ -1,3 +1,7 @@
+// Ember Isle — entrypoint, rewritten in this session (Node 22, stdlib only).
+// Copies game/ and screenshots/ into the output dir and writes dossier.json.
+// The game itself lives in game/: plain static files, no network, no assets.
+// Run locally: MAKEFUN_OUTPUT_DIR=out node main.ts
 // Ember Isle — entrypoint (Node 22, standard library only).
 // The game is this directory's game/ folder: plain static files a desktop browser
 // loads offline (game/index.html, no library, no network request). main.ts copies
@@ -5,7 +9,7 @@
 // /output/dossier.json, the summary the judge reads, with the vendored make.fun library.
 // Survive three days: gather by day, keep a fire burning at night, eat to stay fed.
 //
-// Serve it locally with `node serve.ts`, then open http://localhost:8080.
+// Serve it locally with `node serve.ts`, then open http://localhost:8080 in a desktop browser.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
