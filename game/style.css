@@ -1,7 +1,7 @@
-/* Ember Isle page chrome: a dark backdrop, a centred 960px column, a plain HUD. */
+/* Ember Isle page chrome: dark backdrop, centred column, game-style HUD. */
 body {
   margin: 0;
-  background: #101820;
+  background: #0d141b;
   color: #eee;
   font-family: system-ui, sans-serif;
 }
@@ -9,17 +9,43 @@ body {
   width: 960px;
   margin: 12px auto;
 }
+#title {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 2px 4px 10px;
+}
+#title h1 {
+  margin: 0;
+  font-size: 26px;
+  letter-spacing: 1px;
+  color: #ffb74d;
+}
+#title span {
+  color: #90a4ae;
+  font-size: 14px;
+}
 canvas {
   display: block;
-  border: 3px solid #333;
-  border-radius: 8px;
+  border: 3px solid #3a2f28;
+  border-radius: 12px;
   background: #7ec850;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.55);
 }
 #hud {
   display: flex;
-  gap: 18px;
-  padding: 8px 4px;
-  font-size: 17px;
+  gap: 10px;
+  padding: 10px 0 6px;
+  font-size: 16px;
+}
+#hud span {
+  background: #1c262f;
+  border: 1px solid #37474f;
+  border-radius: 999px;
+  padding: 6px 14px;
+}
+#hud-time {
+  color: #ffe082;
 }
 #help {
   color: #b0bec5;
