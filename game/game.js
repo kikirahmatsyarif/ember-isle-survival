@@ -3,6 +3,7 @@
 // build a campfire and a shelter, eat to stay fed, and keep the wolves away.
 // Controls: WASD or arrows to move, E gather, F eat a berry, B build campfire,
 // N build shelter, R restart after the game ends.
+// Night brings wolves; a lit campfire keeps them at bay.
 const canvas = document.getElementById('game');
 const pen = canvas.getContext('2d');
 const VIEW_W = 960;
